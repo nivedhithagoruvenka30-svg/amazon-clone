@@ -1,0 +1,19 @@
+.sidebar{
+
+width:200px;
+height:100vh;
+
+background:#333;
+color:white;
+
+padding:20px;
+
+}
+
+
+.sidebar li{
+
+list-style:none;
+margin:20px 0;
+
+}
